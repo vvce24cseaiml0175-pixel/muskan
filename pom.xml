@@ -13,8 +13,8 @@
     <properties>
         <maven.compiler.release>25</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <sonar.projectKey>simple-calculator</sonar.projectKey>
-        <sonar.projectName>Simple Calculator</sonar.projectName>
+        <sonar.projectKey>raj</sonar.projectKey>
+        <sonar.projectName>raj</sonar.projectName>
         <sonar.host.url>http://localhost:9000</sonar.host.url>
     </properties>
 
@@ -41,7 +41,7 @@
             <plugin>
                 <groupId>org.sonarsource.scanner.maven</groupId>
                 <artifactId>sonar-maven-plugin</artifactId>
-                <version>5.8.0.7211</version>
+                <version>5.0.0.4389</version>
             </plugin>
 
             <plugin>
